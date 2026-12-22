@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#070b20">
+    <title>NEXORA AI | Choose Your Growth Plan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stars"></div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <span>N</span> NEXORA<span class="cyan">AI</span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#plans">Plans</a>
+            <a href="#features">Features</a>
+            <a href="#faq">FAQs</a>
+        </nav>
+
+        <button class="theme-btn" id="themeBtn"
+            aria-label="Toggle theme">☀️</button>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="eyebrow">✦ THE FUTURE OF PRODUCTIVITY</div>
+
+            <h1>Choose Your <span>Growth Plan</span></h1>
+
+            <p class="subtitle">
+                Powerful tools, intelligent insights and seamless collaboration.
+                Your journey to greatness starts here.
+            </p>
+
+            <!-- BILLING TOGGLE -->
+            <div class="billing">
+
+                <span id="monthlyLabel" class="active-label">
+                    Monthly
+                </span>
+
+                <label class="toggle">
+                    <input type="checkbox" id="billingToggle">
+                    <span class="toggle-slider"></span>
+                </label>
+
+                <span id="yearlyLabel">Yearly</span>
+
+                <span class="save">🔥 SAVE 20%</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRICING PLANS -->
+        <section class="plans" id="plans">
+
+            <!-- STARTER -->
+            <article class="plan-card starter island-one">
+
+                <div class="island-art">🏡</div>
+                <div class="plan-icon">🌱</div>
+
+                <h2>Starter</h2>
+
+                <p class="plan-desc">
+                    Your journey begins here
+                </p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+
+                    <span class="amount"
+                        data-monthly="199"
+                        data-yearly="1910">199</span>
+
+                    <span class="period">/month</span>
+                </div>
+
+                <p class="billing-note">Billed monthly</p>
+
+                <ul>
+                    <li>✓ 5 Projects</li>
+                    <li>✓ Basic AI Tools</li>
+                    <li>✓ 5GB Cloud Storage</li>
+                    <li>✓ Email Support</li>
+                </ul>
+
+                <a href="starter.html" class="plan-btn">
+                    Explore Starter →
+                </a>
+
+            </article>
+
+
+            <!-- PROFESSIONAL -->
+            <article class="plan-card professional island-two">
+
+                <div class="popular">👑 MOST POPULAR</div>
+
+                <div class="island-art">🏰</div>
+                <div class="plan-icon">🚀</div>
+
+                <h2>Professional</h2>
+
+                <p class="plan-desc">
+                    Unlock your full potential
+                </p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+
+                    <span class="amount"
+                        data-monthly="499"
+                        data-yearly="4790">499</span>
+
+                    <span class="period">/month</span>
+                </div>
+
+                <p class="billing-note">Billed monthly</p>
+
+                <ul>
+                    <li>✓ Unlimited Projects</li>
+                    <li>✓ Advanced AI Tools</li>
+                    <li>✓ 50GB Cloud Storage</li>
+                    <li>✓ Priority Support</li>
+                    <li>✓ Premium Templates</li>
+                </ul>
+
+                <a href="professional.html"
+                    class="plan-btn primary-btn">
+                    Choose Professional →
+                </a>
+
+            </article>
+
+
+            <!-- PREMIUM -->
+            <article class="plan-card premium island-three">
+
+                <div class="best-value">✦ BEST VALUE</div>
+
+                <div class="island-art">🏙️</div>
+                <div class="plan-icon">💎</div>
+
+                <h2>Premium</h2>
+
+                <p class="plan-desc">
+                    Experience limitless growth
+                </p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+
+                    <span class="amount"
+                        data-monthly="999"
+                        data-yearly="9590">999</span>
+
+                    <span class="period">/month</span>
+                </div>
+
+                <p class="billing-note">Billed monthly</p>
+
+                <ul>
+                    <li>✓ Unlimited Everything</li>
+                    <li>✓ Advanced AI Insights</li>
+                    <li>✓ 200GB Cloud Storage</li>
+                    <li>✓ 24/7 Priority Support</li>
+                    <li>✓ Team Collaboration</li>
+                </ul>
+
+                <a href="premium.html" class="plan-btn">
+                    Go Premium →
+                </a>
+
+            </article>
+
+        </section>
+
+
+        <!-- AI ASSISTANT -->
+        <section class="assistant-section">
+
+            <div class="robot">🤖</div>
+
+            <div class="assistant-content">
+
+                <span class="assistant-tag">
+                    YOUR AI PLAN GUIDE
+                </span>
+
+                <h2>Hi! I'm <span>Nexa</span> ✨</h2>
+
+                <p id="assistantMessage">
+                    Not sure which plan to choose?
+                    I'm here to help you find your perfect match!
+                </p>
+
+                <div class="assistant-actions">
+
+                    <button class="question-btn"
+                        data-question="student">
+                        🎓 I'm a student
+                    </button>
+
+                    <button class="question-btn"
+                        data-question="business">
+                        💼 I run a business
+                    </button>
+
+                    <button class="question-btn"
+                        data-question="team">
+                        👥 I need a team plan
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BENEFITS -->
+        <section class="features" id="features">
+
+            <div class="eyebrow">✦ WHY NEXORA?</div>
+
+            <h2>
+                Every Plan Comes With <span>More</span>
+            </h2>
+
+            <div class="feature-grid">
+
+                <div class="feature-box">
+                    <div>⚡</div>
+                    <h3>Lightning Fast</h3>
+                    <p>Fast and reliable performance.</p>
+                </div>
+
+                <div class="feature-box">
+                    <div>☁️</div>
+                    <h3>Cloud Sync</h3>
+                    <p>Access your work anywhere.</p>
+                </div>
+
+                <div class="feature-box">
+                    <div>🛡️</div>
+                    <h3>Secure Data</h3>
+                    <p>Your data stays protected.</p>
+                </div>
+
+                <div class="feature-box">
+                    <div>🔄</div>
+                    <h3>Regular Updates</h3>
+                    <p>Fresh features and improvements.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAQ -->
+        <section class="faq" id="faq">
+
+            <div class="eyebrow">✦ GOT QUESTIONS?</div>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <details>
+                <summary>Can I change my plan later?</summary>
+                <p>
+                    Yes! You can choose another plan whenever
+                    your needs change.
+                </p>
+            </details>
+
+            <details>
+                <summary>Can I cancel anytime?</summary>
+                <p>
+                    Yes. You can cancel your subscription at any time.
+                </p>
+            </details>
+
+            <details>
+                <summary>Is yearly billing cheaper?</summary>
+                <p>
+                    Yes! Yearly billing gives you a 20% discount
+                    compared with paying monthly for 12 months.
+                </p>
+            </details>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>NEXORA<span>AI</span></h2>
+
+        <p>Dream Bigger. Build Smarter. Grow Faster.</p>
+
+        <p class="copyright">
+            © 2026 NEXORA AI. Created with ✨ by Usha.
+        </p>
+
+    </footer>
+
+
+    <!-- EXISTING DEMO POPUP -->
+    <div class="modal" id="planModal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="closeModal">×</button>
+
+            <div class="modal-icon">✨</div>
+
+            <h2 id="modalTitle">Welcome!</h2>
+
+            <p id="modalMessage"></p>
+
+            <button class="plan-btn primary-btn" id="modalOk">
+                Awesome!
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
